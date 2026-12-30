@@ -1,0 +1,10 @@
+CH4 151 K / N2 194 K, 5.0 MPa: criterion ['', 'c-phi<=0'] | segment (c-phi)/p from -7.5 to -0.102 | several roots : 0/5822
+N2 900 K / C12 363 K, 6.0 MPa: criterion ['', 'c-phi<=0'] | segment (c-phi)/p from -46.9 to -1.97 | several roots : 0/5822
+CH4 300 K / N2 500 K, 5.0 MPa: criterion ['', 'c-phi<=0'] | segment (c-phi)/p from -0.0758 to -0.00246 | several roots : 0/5822
+O2 100 K / H2 150 K, 10.0 MPa: criterion ['', 'c-phi<=0'] | segment (c-phi)/p from -6.39 to -0.0878 | several roots : 0/5822
+N2 300 K / CH4 400 K, 10.0 MPa: criterion ['c-phi>=0', ''] | segment (c-phi)/p from 0.0014 to 0.0616 | several roots : 0/5822
+C12 700 K / N2 900 K, 10.0 MPa: criterion ['', 'c-phi<=0'] | segment (c-phi)/p from -3.7 to -0.102 | several roots : 0/5822
+converse: He 300 K / air 300 K, bounds on rho and Y
+  u t/h=0.1 : states found, 3 cells, residual 1e-14, Y=[0.007 0.007 0.   ]
+  u t/h=0.5 : states found, 3 cells, residual 5e-15, Y=[0.011 0.029 0.043]
+  u t/h=0.9 : states found, 3 cells, residual 4e-14, Y=[0.043 0.041 0.091]

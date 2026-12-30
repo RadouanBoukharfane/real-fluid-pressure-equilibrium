@@ -1,0 +1,1 @@
+T1 262.97 PR 1.6637 g* | us exact 423.82 predicted 424.21 (+0.09%) | rho2 exact 110.60 predicted 110.52 | defect 0.2693 % p0 per swept volume

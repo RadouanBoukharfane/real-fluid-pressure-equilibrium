@@ -1,0 +1,10 @@
+a/p0 2.7928  v/V 0.0888  injected KE 0.0582  B injection only (a+p0+KE)v 0.3949  B if an equal volume of gas leaves 0.0582
+10 HLLC B 0.2222  excess/KEinj 0.1640  gas out from B 0.0455 V  from the mass 0.0480 V
+10 WENO5 B 0.2879  excess/KEinj 0.2298  gas out from B 0.0282 V  from the mass 0.0708 V
+10 DF B 0.1133  excess/KEinj 0.0551  gas out from B 0.0742 V  from the mass 0.0783 V
+20 HLLC B 0.2544  excess/KEinj 0.1962  gas out from B 0.0370 V  from the mass 0.0391 V
+20 WENO5 B 0.2649  excess/KEinj 0.2068  gas out from B 0.0343 V  from the mass 0.0572 V
+20 DF B 0.1075  excess/KEinj 0.0494  gas out from B 0.0758 V  from the mass 0.0796 V
+40 HLLC B 0.2750  excess/KEinj 0.2168  gas out from B 0.0316 V  from the mass 0.0334 V
+40 WENO5 B 0.2644  excess/KEinj 0.2062  gas out from B 0.0344 V  from the mass 0.0467 V
+40 DF B 0.1231  excess/KEinj 0.0650  gas out from B 0.0717 V  from the mass 0.0752 V

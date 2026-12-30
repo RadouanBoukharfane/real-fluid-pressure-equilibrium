@@ -1,0 +1,3 @@
+coupled+B w=0 | stopped None | pressure averages 107.44 % points 55 % | bounds averages 1.88 % points 3.48 % | min err/bound 1.00 | cost/p 5.02 | err rho avg 0.90 pts 1.24 | residual 2e-12 | returns 72501
+coupled+B w=1 | stopped None | pressure averages 8.05 % points 0.5 % | bounds averages 0.02 % points 0.02 % | min err/bound 1000000000.00 | cost/p 6.25 | err rho avg 0.16 pts 0.17 | residual 4e-12 | returns 130655
+coupled+B w=4 | stopped None | pressure averages 0.57 % points 0.0032 % | bounds averages 0.00 % points 0.00 % | min err/bound 1000000000.00 | cost/p 23.22 | err rho avg 0.01 pts 0.00 | residual 5e-12 | returns 6993

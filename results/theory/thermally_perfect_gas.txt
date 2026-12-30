@@ -1,0 +1,7 @@
+phi'' - T^2 cv'/rho = 0
+phi'' - T^2 cv'/rho = 0
+phi'' - T^2 cv'/rho = 0
+300 1000 K: max pressure error +2.48 % (cold volume fraction 0.32), min +0.0467
+300 1500 K: max pressure error +5.58 % (cold volume fraction 0.32), min +0.1046
+300 3000 K: max pressure error +11.22 % (cold volume fraction 0.34), min +0.2148
+1000 3000 K: max pressure error +2.07 % (cold volume fraction 0.48), min +0.0760

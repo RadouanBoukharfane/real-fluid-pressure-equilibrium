@@ -1,0 +1,14 @@
+CFL 0.8 failed CorrectionFailedError: [FC] Correction not converged after 10 iterations (4 troubled cells left).
+   p min -10.058 MPa, alpha 0.864, cell 38, velocity error 4.3e-14
+   p min -18.701 MPa, alpha 0.663, cell 111, velocity error 1.4e-14
+   p min -18.701 MPa, alpha 0.663, cell 111, velocity error 1.4e-14
+   global minimum -18.701 MPa over 3 evaluations
+CFL 0.4 failed CorrectionFailedError: [FC] Correction not converged after 10 iterations (4 troubled cells left).
+   p min -4.311 MPa, alpha 0.932, cell 38, velocity error 2.8e-14
+   p min -17.000 MPa, alpha 0.769, cell 38, velocity error 1.4e-14
+   p min -17.000 MPa, alpha 0.769, cell 38, velocity error 1.4e-14
+   global minimum -17.000 MPa over 3 evaluations
+CFL 0.1 failed CorrectionFailedError: [FC] Correction not converged after 10 iterations (2 troubled cells left).
+   p min 2.259 MPa, alpha 0.983, cell 38, velocity error 1.4e-14
+   p min -4.066 MPa, alpha 0.942, cell 38, velocity error 1.4e-14
+   global minimum -4.066 MPa over 2 evaluations

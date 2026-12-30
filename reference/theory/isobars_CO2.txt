@@ -1,0 +1,3 @@
+A. phi'' along the isobars (N2: 85-300 K; CO2: 285-600 K): intervals of T where phi''>0 / <0
+  10.0 MPa: sign at the lowest T -1, changes at T = [376.0]
+  15.0 MPa: sign at the lowest T -1, changes at T = [445.0]

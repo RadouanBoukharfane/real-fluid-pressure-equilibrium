@@ -1,0 +1,2 @@
+df_ho balance 0.013412 defect/(p h) 61.358, i.e. 30.68 per front | with E0 without kinetic energy 0.01323
+full balance 0.006893 defect/(p h) 31.535, i.e. 15.77 per front | with E0 without kinetic energy 0.00680

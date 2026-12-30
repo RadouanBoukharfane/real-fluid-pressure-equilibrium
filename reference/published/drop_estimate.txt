@@ -1,0 +1,6 @@
+df_ho_N100 W=3.85 cells | estimate 2.248 p L2 = 0.397 | measured 2.288 p L2 = 0.4037 | ratio 0.98
+df_ho_N25 W=3.10 cells | estimate 7.231 p L2 = 1.276 | measured 6.543 p L2 = 1.1544 | ratio 1.11
+df_ho_N50 W=3.30 cells | estimate 3.849 p L2 = 0.679 | measured 3.729 p L2 = 0.6579 | ratio 1.03
+full_N100 W=1.54 cells | estimate 0.898 p L2 = 0.158 | measured 1.009 p L2 = 0.1781 | ratio 0.89
+full_N25 W=1.44 cells | estimate 3.354 p L2 = 0.592 | measured 3.483 p L2 = 0.6146 | ratio 0.96
+full_N50 W=1.32 cells | estimate 1.539 p L2 = 0.272 | measured 1.694 p L2 = 0.2989 | ratio 0.91

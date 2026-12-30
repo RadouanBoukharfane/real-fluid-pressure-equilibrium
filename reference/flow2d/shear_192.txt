@@ -1,0 +1,4 @@
+case N w scheme | divergence (t/tend) | overshoot | peak dp/p | pmin/p | end: dD X dE dK residual | <p>/p0-1  std p
+shear 192 3.0 HLLC | None | 8.4e-02 | 7.3e-01 | +0.27 | -4.4e-02 -4.0e-02 -2.7e-13 -4.1e-03 -1.3e-16 -3.0e-02 +1.2e-01 3955 661s
+shear 192 3.0 DF | None | 6.1e-02 | 6.4e-01 | +0.36 | -4.7e-02 +2.2e-02 +6.4e-02 -4.9e-03 +2.7e-16 +3.1e-02 +1.1e-01 3961 486s
+shear 192 3.0 WENO5 | None | 6.8e-02 | 6.6e-01 | +0.34 | -8.9e-02 -8.3e-02 -2.8e-13 -5.7e-03 +2.0e-16 -7.7e-02 +1.2e-01 3938 1086s

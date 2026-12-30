@@ -1,0 +1,25 @@
+250 T1 230 PR 2.0000 g* | us exact 443.67 predicted 445.42 (+0.39%) | rho2 exact 235.94 predicted 235.09 | defect 1.6198 % p0 per swept volume
+500 T1 230 PR 2.0000 g* | us exact 443.67 predicted 445.42 (+0.39%) | rho2 exact 235.94 predicted 235.09 | defect 1.6197 % p0 per swept volume
+1000 T1 230 PR 2.0000 g* | us exact 443.67 predicted 445.42 (+0.39%) | rho2 exact 235.94 predicted 235.09 | defect 1.6197 % p0 per swept volume
+2000 T1 230 PR 2.0000 g* | us exact 443.67 predicted 445.42 (+0.39%) | rho2 exact 235.94 predicted 235.09 | defect 1.6197 % p0 per swept volume
+1000 T1 230 PR 2.0000 Gamma (control: 0 expected) | us exact 443.67 predicted 443.67 (+0.00%) | rho2 exact 235.94 predicted 235.94 | defect 0.0000 % p0 per swept volume
+250 T1 230 PR 4.0000 g* | us exact 612.16 predicted 619.66 (+1.22%) | rho2 exact 320.26 predicted 312.90 | defect 15.4357 % p0 per swept volume
+500 T1 230 PR 4.0000 g* | us exact 612.16 predicted 619.66 (+1.22%) | rho2 exact 320.26 predicted 312.90 | defect 15.4356 % p0 per swept volume
+1000 T1 230 PR 4.0000 g* | us exact 612.16 predicted 619.66 (+1.22%) | rho2 exact 320.26 predicted 312.90 | defect 15.4356 % p0 per swept volume
+2000 T1 230 PR 4.0000 g* | us exact 612.16 predicted 619.66 (+1.22%) | rho2 exact 320.26 predicted 312.90 | defect 15.4356 % p0 per swept volume
+1000 T1 230 PR 4.0000 Gamma (control: 0 expected) | us exact 612.16 predicted 612.16 (+0.00%) | rho2 exact 320.26 predicted 320.26 | defect 0.0000 % p0 per swept volume
+250 T1 120 PR 1.5000 g* | us exact 481.28 predicted 482.80 (+0.32%) | rho2 exact 710.72 predicted 710.58 | defect 0.3238 % p0 per swept volume
+500 T1 120 PR 1.5000 g* | us exact 481.28 predicted 482.80 (+0.32%) | rho2 exact 710.72 predicted 710.58 | defect 0.3238 % p0 per swept volume
+1000 T1 120 PR 1.5000 g* | us exact 481.28 predicted 482.80 (+0.32%) | rho2 exact 710.72 predicted 710.58 | defect 0.3238 % p0 per swept volume
+2000 T1 120 PR 1.5000 g* | us exact 481.28 predicted 482.80 (+0.32%) | rho2 exact 710.72 predicted 710.58 | defect 0.3238 % p0 per swept volume
+1000 T1 120 PR 1.5000 Gamma (control: 0 expected) | us exact 481.28 predicted 481.28 (+0.00%) | rho2 exact 710.72 predicted 710.72 | defect -0.0000 % p0 per swept volume
+250 T1 120 PR 2.9814 g* | us exact 553.91 predicted 565.14 (+2.03%) | rho2 exact 759.70 predicted 756.62 | defect 8.5698 % p0 per swept volume
+500 T1 120 PR 2.9814 g* | us exact 553.91 predicted 565.14 (+2.03%) | rho2 exact 759.70 predicted 756.62 | defect 8.5697 % p0 per swept volume
+1000 T1 120 PR 2.9814 g* | us exact 553.91 predicted 565.14 (+2.03%) | rho2 exact 759.70 predicted 756.62 | defect 8.5697 % p0 per swept volume
+2000 T1 120 PR 2.9814 g* | us exact 553.91 predicted 565.14 (+2.03%) | rho2 exact 759.70 predicted 756.62 | defect 8.5696 % p0 per swept volume
+1000 T1 120 PR 2.9814 Gamma (control: 0 expected) | us exact 553.91 predicted 553.91 (+0.00%) | rho2 exact 759.70 predicted 759.70 | defect 0.0000 % p0 per swept volume
+250 T1 120 PR 4.0000 g* | us exact 596.73 predicted 614.52 (+2.98%) | rho2 exact 784.43 predicted 778.24 | defect 19.2764 % p0 per swept volume
+500 T1 120 PR 4.0000 g* | us exact 596.73 predicted 614.52 (+2.98%) | rho2 exact 784.43 predicted 778.24 | defect 19.2760 % p0 per swept volume
+1000 T1 120 PR 4.0000 g* | us exact 596.73 predicted 614.52 (+2.98%) | rho2 exact 784.43 predicted 778.24 | defect 19.2758 % p0 per swept volume
+2000 T1 120 PR 4.0000 g* | us exact 596.73 predicted 614.52 (+2.98%) | rho2 exact 784.43 predicted 778.24 | defect 19.2758 % p0 per swept volume
+1000 T1 120 PR 4.0000 Gamma (control: 0 expected) | us exact 596.73 predicted 596.73 (+0.00%) | rho2 exact 784.43 predicted 784.43 | defect -0.0000 % p0 per swept volume

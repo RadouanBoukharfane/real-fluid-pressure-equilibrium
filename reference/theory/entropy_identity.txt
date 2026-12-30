@@ -1,0 +1,28 @@
+scheme | active nodes | Pi | predicted Pi | uP | max|pdot|/p | L1/bound | cons
+A|B DF2 pep | 2 | +5.3118e+06 | +5.3118e+06 | +5.3118e+06 | 5.7e-13 | 0.00 | 2e-16
+A|B DF8 pep | 8 | +5.3118e+06 | +5.3118e+06 | +5.3118e+06 | 5.7e-13 | 0.00 | 2e-16
+A|B DF2 apec | 2 | -5.6262e+06 | -5.6262e+06 | +5.3118e+06 | 5.1e+02 | 6.69 | 2e-16
+A|B DF8 apec | 8 | -5.6262e+06 | -5.6262e+06 | +5.3118e+06 | 6.5e+02 | 11.22 | 0e+00
+A|B DF2 keep | 2 | +2.1668e+07 | +2.1668e+07 | +5.3118e+06 | 2.2e+03 | 24.54 | 2e-16
+A|B DF8 keep | 8 | +2.1668e+07 | +2.1668e+07 | +5.3118e+06 | 2.7e+03 | 41.13 | 0e+00
+A|B DF2 llf | 2 | +1.6077e+08 | +1.6077e+08 | +5.3118e+06 | 1.3e+04 | 146.48 | 4e-16
+A|B DF8 llf | 8 | +1.6077e+08 | +1.6077e+08 | +5.3118e+06 | 1.6e+04 | 245.53 | 8e-16
+A|B WENO5-LF | 6 | +1.4354e+08 | +1.4354e+08 | +5.3118e+06 | 3.0e+03 | 84.98 | 2e-16
+A|B DG3 pep jump face | 2 | +5.3118e+06 | +5.3118e+06 | +5.3118e+06 | 6.9e-12 | 0.00 | 6e-16
+A|B DG3 apec+LLF jump face | 2 | +1.6077e+08 | +1.6077e+08 | +5.3118e+06 | 7.8e+04 | 146.48 | 4e-16
+A|B DG3 pep jump inner | 4 | +5.3118e+06 | +5.3118e+06 | +5.3118e+06 | 2.9e-12 | 0.00 | 1e-15
+A|B DG3 apec+LLF jump inner | 4 | -5.6262e+06 | -5.6262e+06 | +5.3118e+06 | 1.1e+03 | 11.35 | 1e-15
+B|A DF2 llf | 2 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 1.4e+04 | 159.86 | 4e-16
+B|A DF4 llf | 4 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 1.6e+04 | 213.15 | 8e-16
+B|A DF6 llf | 6 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 1.7e+04 | 245.12 | 4e-16
+B|A DF8 llf | 8 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 1.8e+04 | 267.96 | 2e-15
+B|A DG1 apec+LLF jump face | 2 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 1.4e+04 | 159.86 | 4e-16
+B|A DG1 apec+LLF jump inner | 2 | +5.6262e+06 | +5.6262e+06 | -5.3118e+06 | 5.1e+02 | 6.69 | 2e-16
+B|A DG3 apec+LLF jump face | 2 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 8.4e+04 | 159.86 | 4e-16
+B|A DG3 apec+LLF jump inner | 4 | +5.6262e+06 | +5.6262e+06 | -5.3118e+06 | 1.1e+03 | 11.35 | 4e-16
+B|A DG5 apec+LLF jump face | 2 | +1.7203e+08 | +1.7203e+08 | -5.3118e+06 | 2.1e+05 | 159.86 | 4e-16
+B|A DG5 apec+LLF jump inner | 6 | +5.6262e+06 | +5.6262e+06 | -5.3118e+06 | 1.4e+03 | 14.16 | 8e-16
+TOTAL 174 cases: largest relative error of the identity = 6.6e-13 ; violations of the L1 bound = 0
+N=1 species: unknowns 2, constraints 2, entropy determined: True
+N=2 species: unknowns 4, constraints 3, entropy determined: False
+N=3 species: unknowns 6, constraints 4, entropy determined: False

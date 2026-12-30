@@ -1,0 +1,16 @@
+eps/phi' -1 = -5.8e-11
+(100, 150, 4000000.0) w 0 APEC | crash 0.35 | bounds 17.34 % | pressure 67.923 % | err None | spreading, residual 
+(100, 150, 4000000.0) w 0 APEC-HLLC | crash 0.49 | bounds 18.29 % | pressure 1641.537 % | err None | spreading, residual 
+(100, 150, 4000000.0) w 0 HLLC | crash 0.13 | bounds 0.58 % | pressure 286.130 % | err None | spreading, residual 
+(100, 150, 4000000.0) w 1 APEC | crash 9.08 | bounds 19.11 % | pressure 88.696 % | err None | spreading, residual ['-4.4e-01', '3.8e-14']
+(100, 150, 4000000.0) w 1 APEC-HLLC | crash None | bounds 3.10 % | pressure 41.345 % | err 0.504 | spreading, residual ['-1.8e+00', '6.7e-14']
+(100, 150, 4000000.0) w 1 HLLC | crash None | bounds 2.19 % | pressure 35.030 % | err 0.545 | spreading, residual ['-1.8e+00', '3.9e-14']
+(100, 150, 4000000.0) w 2 APEC | crash None | bounds 15.83 % | pressure 3.579 % | err 0.67 | spreading, residual ['-3.2e-01', '-5.1e-14']
+(100, 150, 4000000.0) w 2 APEC-HLLC | crash None | bounds 0.70 % | pressure 13.226 % | err 0.261 | spreading, residual ['-6.8e-01', '-7.6e-14']
+(100, 150, 4000000.0) w 2 HLLC | crash None | bounds 0.54 % | pressure 9.013 % | err 0.273 | spreading, residual ['-8.3e-01', '-4.6e-14']
+(100, 150, 4000000.0) w 4 APEC | crash None | bounds 1.63 % | pressure 0.747 % | err 0.216 | spreading, residual ['-3.3e-02', '2.1e-14']
+(100, 150, 4000000.0) w 4 APEC-HLLC | crash None | bounds 0.13 % | pressure 3.525 % | err 0.103 | spreading, residual ['-1.1e-01', '4.9e-14']
+(100, 150, 4000000.0) w 4 HLLC | crash None | bounds 0.10 % | pressure 1.500 % | err 0.099 | spreading, residual ['-1.6e-01', '1.7e-14']
+(100, 150, 4000000.0) w 8 APEC | crash None | bounds 0.00 % | pressure 0.180 % | err 0.042 | spreading, residual ['-1.1e-03', '1.1e-14']
+(100, 150, 4000000.0) w 8 APEC-HLLC | crash None | bounds 0.01 % | pressure 0.817 % | err 0.024 | spreading, residual ['-1.8e-02', '3.4e-14']
+(100, 150, 4000000.0) w 8 HLLC | crash None | bounds 0.00 % | pressure 0.205 % | err 0.021 | spreading, residual ['-2.1e-02', '-5.8e-16']

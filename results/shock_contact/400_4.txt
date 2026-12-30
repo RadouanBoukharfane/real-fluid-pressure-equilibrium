@@ -1,0 +1,6 @@
+exact p*/p0 2.9814 u* 51.96 rl 288.80 rr 759.70 us 443.7 sR 553.9 sL -337.5 | residual 5.7e-14 | M 400 w 4.0
+PAMPA-B pmax/p* 1.1802 pmin/p0 0.8922 defect E/(p0) -1.01e-14 mass -6e-15 returns 1474 steps 482 | avg L1r 0.586 L1p 0.536 pc 1.07 pp 0.0302 dxs 0.0978 mel 8 | pts L1r 0.56 L1p 0.785 pc 0.0584 pp 0.0317 dxs 0.237 mel 6
+PAMPA pmax/p* 1.4751 pmin/p0 0.8236 defect E/(p0) -1.01e-14 mass -6e-15 returns 0 steps 494 | avg L1r 0.556 L1p 0.515 pc 0.937 pp 0.0454 dxs 0.209 mel 8 | pts L1r 0.575 L1p 1.15 pc 0.0549 pp 0.048 dxs 0.327 mel 6
+WENO5 pmax/p* 1.1405 pmin/p0 0.9059 defect E/(p0) -7.54e-15 mass -7e-15 returns 0 steps 479 | avg L1r 0.586 L1p 0.738 pc 0.116 pp -0.00442 dxs 0.281 mel 7
+HLLC pmax/p* 1.1119 pmin/p0 0.9944 defect E/(p0) -5.87e-15 mass -5e-15 returns 0 steps 478 | avg L1r 0.579 L1p 0.783 pc 0.022 pp 0.00974 dxs 0.402 mel 7
+DF pmax/p* 1.1204 pmin/p0 0.9944 defect E/(p0) 4.53e-02 mass -5e-15 returns 0 steps 476 | avg L1r 0.972 L1p 3.48 pc 0.618 pp 0.494 dxs 4.77 mel 7

@@ -1,0 +1,8 @@
+1. Periodic domain, identity solver: nothing changes; mass, momentum, energy exact, p and u uniform, bounds satisfied -> valid counterexample
+2. Weight h/2: one node B becomes A; change of mass / (h (rA-rB)) = 0.5 = ut/h; same for energy -> valid counterexample
+3. Convex case: N2 4 MPa 180/280 K, mixed cell theta=.5
+   D=3.6363e+04 J/m3 >0 ; q=1513.139 ; added kinetic energy / D = 1.000000000000 ; velocities +-(17.261, 30.802) m/s ; exact pressure everywhere
+4. min of Gamma between isobar and chord, and L1 bound on pressure, contact 120/230 K, 10 MPa
+   Gamma min 0.504 max 1.003 | max D/p 1.461 at theta 0.55 ; Gmin*D/p 0.736 ; exact pressure error of the average 1.075 (max 1.098)
+5. Any weights: min of sum w_k D(alpha_k) at fixed mass = min over a subset and a single mixed cell
+   smallest (sum - bound)/p over 40000 draws: -1.240e-10 (must be >= 0)

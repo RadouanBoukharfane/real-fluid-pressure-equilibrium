@@ -1,0 +1,9 @@
+1) identity c-phi = p(gA-gB)[s(1-w)(1-TB/T)+(1-s)w(TA/T-1)], n=4 species
+   max error 4.7e-15 ; minimum of the signed term 2.0e-05 (must be >0)
+2) bounds (rho,Y), two pure gases: theoretical criterion kappa>=m^2 against scan
+   disagreements: 0 out of [210, 190] (possible, impossible)
+3) conservative, exactly PEP scheme (f_S=mean, f_H=(G_i S_j+S_i G_j)/2), sharp contact
+   He 300 K / air 300 K                 exit at u t/h=0.002 ; excess T 0.0 %, G 34.2 % ; drift of sum(phi) 4e-16
+   He 300 K / air 600 K                 exit at u t/h=0.002 ; excess T 104.2 %, G 34.2 % ; drift of sum(phi) 2e-16
+   air 300 K / SF6 600 K                exit at u t/h=0.002 ; excess T 104.2 %, G 34.2 % ; drift of sum(phi) 4e-16
+   N2 900 K / C12 363 K (ideal gas)     exit at u t/h=0.002 ; excess T 172.1 %, G 34.2 % ; drift of sum(phi) 2e-15

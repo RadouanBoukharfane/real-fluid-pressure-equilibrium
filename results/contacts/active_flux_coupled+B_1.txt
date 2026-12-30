@@ -1,0 +1,1 @@
+coupled+B w=1.0 stopped None | pressure avg 8.05 pts 0.5 | bounds avg 0.02 pts 0.02

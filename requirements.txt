@@ -1,0 +1,7 @@
+# versions used for the paper: Python 3.12.3, NumPy 1.26.4, SciPy 1.13.1, Matplotlib 3.9.2
+numpy>=1.26
+scipy>=1.13
+matplotlib>=3.9
+# optional: sympy (theory/thermally_perfect_gas, theory/proof_checks), CoolProp (theory/eos_comparison)
+sympy
+CoolProp

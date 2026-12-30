@@ -1,0 +1,5 @@
+# state 0 r 45.000 T 290.200 u 0.0 p 3.81672e+06 c 352.07
+# state 1 r 500.000 T 124.026 u 100.0 p 3.81672e+06 c 291.71
+# t/te pmean/p0 pmin/p0 pmax/p0 rmin rmax mixing_cost/(p0V) defectE/(p0V) kinetic/(p0V) residual defectM p_std
+0.00000 1.000000 1.00000 1.00000 45.0000 45.0000 -8.006620e-16 0.000000e+00 0.000000e+00 0.0e+00 0.0e+00 0.0000e+00
+# DIVERGENCE t/te 0.00989 cell x/h 0.03 y/h -0.53 : r 301.785 T 105.43 p/p0 -0.0023 c2 2.08e+04

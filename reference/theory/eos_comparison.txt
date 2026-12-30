@@ -1,0 +1,19 @@
+case | EoS | strict sign of phi-c | curvature change of phi? | max|phi-c|/p | inversion (K) | worst (sum D)/D(theta)
+Nitrogen 10 MPa 120-230 K | HEOS | + | no | 1.558 | [] | 1.0000
+Nitrogen 10 MPa 120-230 K | PR | + | no | 1.461 | [] | 1.0000
+Nitrogen 5 MPa 100-300 K | HEOS | + | yes | 5.884 | ['184'] | 0.9784
+Nitrogen 5 MPa 100-300 K | PR | + | yes | 5.875 | ['180'] | 0.9743
+Nitrogen 4 MPa 180-280 K | HEOS | - | no | 0.007 | [] | 1.0000
+Nitrogen 4 MPa 180-280 K | PR | - | no | 0.009 | [] | 1.0000
+Nitrogen 4 MPa 100-150 K | HEOS | + | no | 6.406 | [] | 1.0000
+Nitrogen 4 MPa 100-150 K | PR | + | no | 6.319 | [] | 1.0000
+CarbonDioxide 10 MPa 290-360 K | HEOS | + | yes | 3.019 | ['359'] | 1.0000
+CarbonDioxide 10 MPa 290-360 K | PR | + | yes | 2.657 | ['359'] | 1.0000
+CarbonDioxide 15 MPa 300-400 K | HEOS | + | no | 1.768 | [] | 1.0000
+CarbonDioxide 15 MPa 300-400 K | PR | + | no | 1.480 | [] | 1.0000
+Methane 10 MPa 130-300 K | HEOS | + | yes | 5.148 | ['274'] | 0.9932
+Methane 10 MPa 130-300 K | PR | + | yes | 5.151 | ['276'] | 0.9939
+Oxygen 10 MPa 100-300 K | HEOS | + | yes | 6.304 | ['252'] | 0.9946
+Oxygen 10 MPa 100-300 K | PR | + | yes | 6.353 | ['252'] | 0.9947
+Water 25 MPa 500-900 K | HEOS | + | yes | 14.728 | ['782'] | 0.9865
+Water 25 MPa 500-900 K | PR | + | yes | 12.245 | ['738'] | 0.9746

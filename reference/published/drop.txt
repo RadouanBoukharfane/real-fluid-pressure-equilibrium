@@ -1,0 +1,6 @@
+df_ho_N100: code 0.4037 | balance 0.4037 | "segment" part 0.3945 | median T(.4-.7) 1005 K (150 cells) | v min -0.36 max 0.47, sum/N2 -4.5e-13 | mixed width 7.00 cells completed defect/(p L2) 2.299
+df_ho_N25: code 1.1544 | balance 1.1544 | "segment" part 1.1516 | median T(.4-.7) 884 K (28 cells) | v min -0.21 max 0.25, sum/N2 -1.2e-13 | mixed width 5.50 cells completed defect/(p L2) 6.474
+df_ho_N50: code 0.6579 | balance 0.6579 | "segment" part 0.6518 | median T(.4-.7) 812 K (48 cells) | v min -0.23 max 0.27, sum/N2 -2.3e-13 | mixed width 6.50 cells completed defect/(p L2) 3.689
+full_N100: code 0.1781 | balance 0.1781 | "segment" part 0.1774 | median T(.4-.7) 1196 K (52 cells) | v min -0.39 max 0.25, sum/N2 -4.4e-13 | mixed width 3.50 cells completed defect/(p L2) 1.014
+full_N25: code 0.6146 | balance 0.6146 | "segment" part 0.6133 | median T(.4-.7) 875 K (4 cells) | v min -0.35 max 0.29, sum/N2 -1.1e-13 | mixed width 2.50 cells completed defect/(p L2) 3.447
+full_N50: code 0.2989 | balance 0.2989 | "segment" part 0.2979 | median T(.4-.7) 0 K (0 cells) | v min -0.38 max 0.28, sum/N2 -2.2e-13 | mixed width 2.50 cells completed defect/(p L2) 1.676

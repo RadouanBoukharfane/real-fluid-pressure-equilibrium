@@ -1,0 +1,28 @@
+== single_1.5.json apec 24 pairs
+ crashs: [([100, 200, 4000000.0], '-', 'entropy predicts +'), ([100, 200, 6000000.0], '-', 'entropy predicts +')]
+  density error: worse direction='-' 77% ; worse direction = entropy prediction 50% (n=22)
+  pressure: worse direction='-' 41% ; worse direction = entropy prediction 77% (n=22)
+  undershoot on the warm side: worse direction='-' 100% ; worse direction = entropy prediction 36% (n=22)
+  overshoot on the cold side: worse direction='-' 0% ; worse direction = entropy prediction 64% (n=22)
+  Pi0 vs antisymmetric entropy drift at 5 cells : pearson 0.89, same sign 92%, slope 4.5 ; median symmetric part -8.7e-03
+== single_1.5.json ME 24 pairs
+ crashs: [([100, 200, 4000000.0], '-', 'entropy predicts +'), ([120, 160, 4000000.0], '-', 'entropy predicts -'), ([100, 200, 6000000.0], '-', 'entropy predicts +')]
+  density error: worse direction='-' 91% ; worse direction = entropy prediction 41% (n=22)
+  pressure: worse direction='-' 91% ; worse direction = entropy prediction 41% (n=22)
+  undershoot on the warm side: worse direction='-' 100% ; worse direction = entropy prediction 41% (n=22)
+  overshoot on the cold side: worse direction='-' 0% ; worse direction = entropy prediction 59% (n=22)
+  Pi0 vs antisymmetric entropy drift at 5 cells : pearson 0.85, same sign 96%, slope 4.4 ; median symmetric part -7.6e-03
+== single_3.0.json apec 24 pairs
+ crashs: [([100, 200, 4000000.0], '-', 'entropy predicts +')]
+  density error: worse direction='-' 79% ; worse direction = entropy prediction 12% (n=24)
+  pressure: worse direction='-' 21% ; worse direction = entropy prediction 54% (n=24)
+  undershoot on the warm side: worse direction='-' 100% ; worse direction = entropy prediction 33% (n=24)
+  overshoot on the cold side: worse direction='-' 0% ; worse direction = entropy prediction 67% (n=24)
+  Pi0 vs antisymmetric entropy drift at 5 cells : pearson 1.00, same sign 100%, slope 5.2 ; median symmetric part -5.7e-04
+== single_3.0.json ME 24 pairs
+ crashs: [([100, 200, 4000000.0], '-', 'entropy predicts +')]
+  density error: worse direction='-' 92% ; worse direction = entropy prediction 38% (n=24)
+  pressure: worse direction='-' 92% ; worse direction = entropy prediction 38% (n=24)
+  undershoot on the warm side: worse direction='-' 100% ; worse direction = entropy prediction 38% (n=24)
+  overshoot on the cold side: worse direction='-' 0% ; worse direction = entropy prediction 62% (n=24)
+  Pi0 vs antisymmetric entropy drift at 5 cells : pearson 0.99, same sign 100%, slope 5.5 ; median symmetric part -9.7e-04

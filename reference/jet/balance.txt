@@ -1,0 +1,9 @@
+10 HLLC nominal injected jet volume/V 0.0888 mass equivalent 0.0928 | S(I-phi)/p0V -0.0146 = S(c-phi) -0.1840 + S(I-c) 0.1695 | kin 0.0527 | mean (p/p0-1)/Gamma -0.0145 Gamma gas 0.427
+10 DF nominal injected jet volume/V 0.0888 mass equivalent 0.0898 | S(I-phi)/p0V 0.0568 = S(c-phi) -0.1858 + S(I-c) 0.2426 | kin 0.0528 | mean (p/p0-1)/Gamma 0.0569 Gamma gas 0.427
+10 WENO5 nominal injected jet volume/V 0.0888 mass equivalent 0.0906 | S(I-phi)/p0V 0.0211 = S(c-phi) -0.2257 + S(I-c) 0.2469 | kin 0.0411 | mean (p/p0-1)/Gamma 0.0212 Gamma gas 0.427
+20 HLLC nominal injected jet volume/V 0.0888 mass equivalent 0.0937 | S(I-phi)/p0V -0.0142 = S(c-phi) -0.2158 + S(I-c) 0.2015 | kin 0.0528 | mean (p/p0-1)/Gamma -0.0142 Gamma gas 0.427
+20 DF nominal injected jet volume/V 0.0888 mass equivalent 0.0897 | S(I-phi)/p0V 0.0521 = S(c-phi) -0.2271 + S(I-c) 0.2792 | kin 0.0521 | mean (p/p0-1)/Gamma 0.0522 Gamma gas 0.427
+20 WENO5 nominal injected jet volume/V 0.0888 mass equivalent 0.0919 | S(I-phi)/p0V 0.0098 = S(c-phi) -0.2080 + S(I-c) 0.2178 | kin 0.0471 | mean (p/p0-1)/Gamma 0.0099 Gamma gas 0.427
+40 HLLC nominal injected jet volume/V 0.0888 mass equivalent 0.0943 | S(I-phi)/p0V -0.0200 = S(c-phi) -0.2415 + S(I-c) 0.2216 | kin 0.0534 | mean (p/p0-1)/Gamma -0.0199 Gamma gas 0.427
+40 DF nominal injected jet volume/V 0.0888 mass equivalent 0.0901 | S(I-phi)/p0V 0.0665 = S(c-phi) -0.2361 + S(I-c) 0.3026 | kin 0.0525 | mean (p/p0-1)/Gamma 0.0666 Gamma gas 0.427
+40 WENO5 nominal injected jet volume/V 0.0888 mass equivalent 0.0929 | S(I-phi)/p0V -0.0162 = S(c-phi) -0.2304 + S(I-c) 0.2142 | kin 0.0502 | mean (p/p0-1)/Gamma -0.0161 Gamma gas 0.427

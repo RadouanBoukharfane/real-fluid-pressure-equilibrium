@@ -1,0 +1,12 @@
+A. phi'' along the isobars (N2: 85-300 K; CO2: 285-600 K): intervals of T where phi''>0 / <0
+  3.6 MPa: sign at the lowest T -1, changes at T = [151.5]
+  4.0 MPa: sign at the lowest T -1, changes at T = [159.5]
+  6.0 MPa: sign at the lowest T -1, changes at T = [198.0]
+  10.0 MPa: sign at the lowest T -1, changes at T = [264.5]
+B. identities on random data (random g)
+  single energy flux: 2.248772140951261e-16  Pi_j local : 5.14954198023246e-15
+C. a single intermediate state M: largest total Pi attainable with Z in [rho_i,rho_i+1], divided by |P(A,B)|
+  100-150 K 4 MPa, position of M 1% ... 99% (worse direction): -1.08 -1.19 -1.27 -0.79 +0.32 +0.57 -0.24 -0.74 -0.91
+  170-290 K 4 MPa, position of M 1% ... 99% (worse direction): -1.09 -1.25 -1.52 -1.09 +0.65 -0.25 -0.06 -0.57 -0.85
+  100-250 K 10 MPa, position of M 1% ... 99% (worse direction): -30.16 -75.92 -147.93 -86.56 -1.74 -26.63 -75.91 -34.66 -12.34
+  140-180 K 10 MPa, position of M 1% ... 99% (worse direction): -0.91 -0.75 -0.28 +0.36 +0.34 -0.59 -0.99 -1.01 -1.00

@@ -1,0 +1,4 @@
+LLF times 60  | min X/bound 2.734 | min L1/bound 2.734 | excess over bounds 4.3 % | final X/bound ['10.0', '11.2']
+HLLC times 60  | min X/bound 0.979 | min L1/bound 0.979 | excess over bounds 4.0 % | final X/bound ['2.5', '3.2']
+WENO5 times 61  | min X/bound 2.016 | min L1/bound 2.016 | excess over bounds 5.5 % | final X/bound ['3.9', '4.5']
+APEC times 11 crash | min X/bound -0.461 | min L1/bound 0.203 | excess over bounds 30.0 % | final X/bound ['0.6', '-0.5']

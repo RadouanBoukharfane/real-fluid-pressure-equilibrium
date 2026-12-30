@@ -1,0 +1,11 @@
+reference of the code: sum|E0|/(p L2)=5.668
+with enthalpy of formation : 41.55 ; zero energy in the drop : 1.158
+complete 18 % of the code = 1.02 p L2 = 2.5 % (formation) = 88 % (drop at 0)
+DF+HO 40 % of the code = 2.27 p L2 = 5.5 % (formation) = 196 % (drop at 0)
+W=1 : cost 37.2 p h per unit perimeter ; width Y 1.47 ; 10-90% 1.10 ; defect N=100 : 0.103
+W=2 : cost 74.3 p h per unit perimeter ; width Y 2.94 ; 10-90% 2.20 ; defect N=100 : 0.206
+W=3 : cost 111.5 p h per unit perimeter ; width Y 4.42 ; 10-90% 3.29 ; defect N=100 : 0.309
+W=4 : cost 148.7 p h per unit perimeter ; width Y 5.89 ; 10-90% 4.39 ; defect N=100 : 0.412
+W=5 : cost 185.9 p h per unit perimeter ; width Y 7.36 ; 10-90% 5.49 ; defect N=100 : 0.515
+W=6 : cost 223.0 p h per unit perimeter ; width Y 8.83 ; 10-90% 6.59 ; defect N=100 : 0.618
+W=8 : cost 297.4 p h per unit perimeter ; width Y 11.78 ; 10-90% 8.79 ; defect N=100 : 0.824

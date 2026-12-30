@@ -1,0 +1,11 @@
+100.0 300.0 5000000.0 1.0
+rho 793.0956948724813 56.917073243557645 max(phi-c)/p 5.884740307810622 | min conservative p -18.71 MPa at alpha=0.66
+  alpha 0.02 p=4.33 MPa
+  alpha 0.05 p=3.22 MPa
+  alpha 0.10 p=1.11 MPa
+  alpha 0.20 p=-3.70 MPa
+  alpha 0.30 p=-8.58 MPa
+  alpha 0.50 p=-16.32 MPa
+  alpha 0.80 p=-15.78 MPa
+  alpha 0.90 p=-8.84 MPa
+p<0 for alpha between 0.125 and 0.971

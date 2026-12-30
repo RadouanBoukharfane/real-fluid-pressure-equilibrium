@@ -1,0 +1,18 @@
+(1) torsion identity: 0
+(2) counterexample: Gibbs 0  phi"= C*p**2/(R**2*rho**3)  sigma"= 0
+(3) T1-T2,p | P | bound max|dp/dt|h/(|u|p) | LP | ratio
+100-200,4MPa | +5.3118e+04 | 1.003022e+00 | 1.003022e+00 | 1.000000
+100-125,4MPa | -2.1808e+04 | 1.364041e+00 | 1.364041e+00 | 1.000000
+110-140,4MPa | -2.3885e+04 | 1.569247e+00 | 1.569247e+00 | 1.000000
+135-200,4MPa | +2.4673e+04 | 3.409767e-02 | 3.409767e-02 | 1.000000
+200-300,4MPa | +2.0458e+02 | 2.047381e-04 | 2.047381e-04 | 1.000000
+100-200,10MPa | -6.7274e+04 | 6.193135e-01 | 6.193135e-01 | 1.000000
+125-131,10MPa | -9.1188e+01 | 2.000446e-03 | 2.000446e-03 | 1.000000
+(4) asymptotics P ~ D^3 rho phi"^2/(12X^3) d2(1/T)/d(1/X)2
+150 K 6.0 MPa : P/P_asympt for D/rho=8%,4%,2% : [1.004 1.001 1.   ]
+110 K 4.0 MPa : P/P_asympt for D/rho=8%,4%,2% : [1.005 1.001 1.   ]
+250 K 4.0 MPa : P/P_asympt for D/rho=8%,4%,2% : [1.002 1.    1.   ]
+(5) sign of d2(1/T)/d(1/X)2 and X>0 along the isobars N2-PR
+4 MPa X>0:True zeros of phi'' at T=[159.9] ; zeros of the torsion W at T=[129.7, 159.7, 160.0, 210.8]
+6 MPa X>0:True zeros of phi'' at T=[198.5] ; zeros of the torsion W at T=[139.2, 198.3, 198.6, 286.1]
+10 MPa X>0:True zeros of phi'' at T=[264.6] ; zeros of the torsion W at T=[152.4, 264.4, 264.7]
